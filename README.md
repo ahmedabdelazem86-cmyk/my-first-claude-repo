@@ -2,7 +2,7 @@
 
 A personal workspace for experimenting with Claude Code and GitHub.
 
-## Whats Inside
+## What's Inside
 
 - Notes and scripts from Claude Code sessions
 
